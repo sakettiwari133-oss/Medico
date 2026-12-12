@@ -1,0 +1,23 @@
+id,slug,label,category,description,rx_required,unit,base_price
+1,paracetamol,Paracetamol,Pain & Fever,"Reduces fever and relieves mild to moderate pain, from headaches to body ache.",0,strip of 10 tablets,28.0
+2,azithromycin,Azithromycin,Antibiotic,"Treats bacterial infections such as throat, sinus and chest infections.",1,strip of 3 tablets,95.0
+3,cetirizine,Cetirizine,Allergy,"Relieves sneezing, runny nose, watery eyes and itching from allergies.",0,strip of 10 tablets,22.0
+4,insulin,Insulin,Diabetes,Injectable hormone used to manage blood sugar levels in diabetes.,1,"vial, 10 ml",420.0
+5,ibuprofen,Ibuprofen,Pain & Inflammation,"Relieves pain, swelling and inflammation from injuries or arthritis.",0,strip of 10 tablets,32.0
+6,amoxicillin,Amoxicillin,Antibiotic,Broad-spectrum antibiotic used for a wide range of bacterial infections.,1,strip of 10 capsules,88.0
+7,ors,ORS Rehydration Salts,Hydration,"Replaces fluids and salts lost through dehydration, diarrhea or heat.",0,pack of 1 sachet,20.0
+8,pantoprazole,Pantoprazole,Digestive,"Reduces stomach acid production; used for acidity, reflux and ulcers.",0,strip of 10 tablets,65.0
+9,metformin,Metformin,Diabetes,Helps control blood sugar levels in type 2 diabetes.,1,strip of 10 tablets,35.0
+10,aspirin,Aspirin,Pain & Heart,"Relieves mild pain and, in low doses, helps protect heart health.",0,strip of 10 tablets,18.0
+11,cough_syrup,Cough Syrup,Respiratory,"Soothes cough, throat irritation and congestion.",0,"bottle, 100 ml",110.0
+12,vitamin_c,Vitamin C,Vitamins,Supports immunity and general wellness with daily vitamin C.,0,strip of 15 tablets,40.0
+13,antacid,Antacid,Digestive,"Fast relief from acidity, heartburn and indigestion.",0,"bottle, 200 ml",95.0
+14,bandage,Bandage / First Aid,First Aid,Sterile dressing for covering and protecting cuts and wounds.,0,"pack, 1 roll",45.0
+15,omeprazole,Omeprazole,Digestive,"Reduces acid production, used to treat reflux and stomach ulcers.",0,strip of 10 capsules,58.0
+16,losartan,Losartan,Cardiac,Helps control high blood pressure and protects the heart.,1,strip of 10 tablets,75.0
+17,atorvastatin,Atorvastatin,Cardiac,Lowers cholesterol levels to reduce risk of heart disease.,1,strip of 10 tablets,82.0
+18,salbutamol,Salbutamol Inhaler,Respiratory,Relieves asthma symptoms and sudden breathing difficulty.,1,"inhaler, 200 doses",165.0
+19,diclofenac_gel,Diclofenac Gel,Pain & Inflammation,"Topical gel for muscle, joint and back pain relief.",0,"tube, 30 g",98.0
+20,multivitamin,Multivitamin,Vitamins,Daily supplement covering essential vitamins and minerals.,0,strip of 15 tablets,150.0
+21,loratadine,Loratadine,Allergy,Non-drowsy relief from allergy symptoms like sneezing and itching.,0,strip of 10 tablets,38.0
+22,domperidone,Domperidone,Digestive,"Relieves nausea, vomiting and bloating.",0,strip of 10 tablets,30.0

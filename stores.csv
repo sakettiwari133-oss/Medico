@@ -1,0 +1,19 @@
+id,city_id,name,address,lat,lng,phone,is_24_hours,open_time,close_time,price_factor
+1,1,LifeCare 24x7 Pharmacy,"Alpha 1 Market, Greater Noida",28.4771,77.5063,+91 90000 11122,1,,,1.05
+2,1,Apollo Pharmacy,"Gamma 2, Greater Noida",28.4695,77.4988,+91 90000 22233,0,08:00,23:00,1.15
+3,1,Om Sai Medicos,"Beta 1 Commercial Belt, Greater Noida",28.4812,77.5102,+91 90000 33344,0,07:00,22:00,0.92
+4,1,MedPlus Health Services,"Pari Chowk, Greater Noida",28.465,77.5039,+91 90000 44455,1,,,0.97
+5,1,Sharma Medicos,"Surajpur Site C, Greater Noida",28.489,77.495,+91 90000 55566,0,09:00,21:30,0.9
+6,1,City Care Pharmacy,"Knowledge Park III, Greater Noida",28.4715,77.489,+91 90000 66677,0,00:00,02:00,1.1
+7,2,Guardian Pharmacy,"Sector 62 Market, Noida",28.6255,77.3661,+91 90111 11122,1,,,1.08
+8,2,Netmeds Store,"Sector 59, Noida",28.6161,77.369,+91 90111 22233,0,08:30,22:30,0.88
+9,2,Wellness Forever,"Sector 18, Noida",28.5698,77.326,+91 90111 33344,0,09:00,23:00,1.02
+10,2,Metro Medicals,"Sector 50, Noida",28.5735,77.3625,+91 90111 44455,0,07:30,21:00,0.95
+11,2,Sunrise Pharmacy 24/7,"Sector 76, Noida",28.5992,77.3809,+91 90111 55566,1,,,1.12
+12,2,HealthKart Plus,"Sector 15, Noida",28.5847,77.3178,+91 90111 66677,0,00:00,01:30,1.18
+13,3,Fortis La Femme Pharmacy,"Inner Circle, CP, Delhi",28.633,77.2192,+91 90222 11122,1,,,1.2
+14,3,Shree Balaji Pharmacy,"Janpath, Delhi",28.626,77.2183,+91 90222 22233,0,08:00,22:00,1.06
+15,3,MedPlus Health Services,"Barakhamba Road, Delhi",28.63,77.226,+91 90222 33344,0,09:00,21:00,0.98
+16,3,Apollo Pharmacy,"Panchkuian Road, Delhi",28.6395,77.205,+91 90222 44455,1,,,1.14
+17,3,City Care Pharmacy,"Gole Market, Delhi",28.636,77.202,+91 90222 55566,0,07:00,23:30,0.93
+18,3,Netmeds Store,"Karol Bagh, Delhi",28.652,77.19,+91 90222 66677,0,00:00,01:00,1.03
